@@ -10,10 +10,10 @@ const Counter =({title}) => {
     const [count, setCount] = useState(0);
     
     const handleCount= (operator) => {
-        if (operator === "-" && count > 0) {
+        if (operator === "restar" && count > 0) {
             setCount(count - 1);
         }
-        if (operator === "+") {
+        if (operator === "sumar") {
             setCount(count + 1);
         }
     }
@@ -24,9 +24,9 @@ const Counter =({title}) => {
 
             <div className= "counter-buttons">
 
-            <button onClick={() => handleCount("+")}> + </button>
+            <button onClick={() => handleCount("sumar")}> sumar </button>
             <p> {count} </p>
-            <button onClick={() => handleCount("-")}> - </button>
+            <button onClick={() => handleCount("restar")}> restar </button>
 
             </div>
 
